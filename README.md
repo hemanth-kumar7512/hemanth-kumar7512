@@ -1,16 +1,19 @@
-## Hi there 👋
+Hi, I'm Hemanth 👋
+Data Analyst | Python | SQL | Power BI |Tableau...I turn raw data into insights and dashboards
+Based in Banglore, Karnataka, India
 
-<!--
-**hemanth-kumar7512/hemanth-kumar7512** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building Retail Sales Analysis project using PostgreSQL.Creating portfolio projects for Data Analytics
+Learning Machine Learning for business forecasting
+Open to Data Analyst / BI Analyst roles
 
-Here are some ideas to get you started:
+*Languages*: Python, SQL
+*Visualization*: Power BI, Tableau, Matplotlib 
+*Libraries*: Numpy, Pandas
+*Database*: PostgreSQL, MySQL
+*Other*: Excel, Git, Jupyter Notebook
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+LinkedIn: [https://www.linkedin.com/in/dasari-hemanth-kumar-033127314]
+Email: [kumhemanth75@gmail.com]
+Portfolio: [your-portfolio/github]
+Always open to collaborate on data projects
+
