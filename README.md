@@ -2,7 +2,7 @@ Hi, I'm Hemanth kumar 👋.
 Data Analyst | Python | SQL | Power BI |Tableau...I turn raw data into insights and dashboards.
 Based in Banglore, Karnataka, India
 
-Building Retail Sales Analysis project using PostgreSQL.Creating portfolio projects for Data Analytics.Learning Machine Learning for business forecasting.Open to Data Analyst / BI Analyst roles.
+Building Retail Sales Analysis project using MySQL.Creating portfolio projects for Data Analytics.Learning Machine Learning for business forecasting.Open to Data Analyst / BI Analyst roles.
 
 *Languages*: Python, SQL | *Visualization*: Power BI, Tableau, Matplotlib | *Libraries*: Numpy, Pandas | *Database*: PostgreSQL, MySQL | *Other*: Excel, Git, Jupyter Notebook.
 
